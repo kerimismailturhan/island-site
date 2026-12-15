@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik politikası — Island</title>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="en/privacy.html">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html"><i></i>Island</a>
+    <ul>
+      <li><a href="index.html#ozellikler">Özellikler</a></li>
+      <li><a href="index.html#sss">SSS</a></li>
+      <li><a href="en/privacy.html">English</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="doc">
+  <h1>Gizlilik politikası</h1>
+  <p class="updated">Son güncelleme: 13 Aralık 2026</p>
+
+  <h2>Kısaca</h2>
+  <ul>
+    <li>Island'da hesap yok. Reklam, analiz ve izleme yok.</li>
+    <li>Mac'inde okuduğu şeyler (pano, mesajlar, bildirimler, ekran süresi, dosyalar) Mac'inde kalır; hiçbir sunucuya gönderilmez.</li>
+    <li>İnternete yalnızca aşağıda yazan işler için çıkar, her iş için yalnızca o işin servisine.</li>
+  </ul>
+
+  <h2>Mac'inde kalanlar</h2>
+  <ul>
+    <li><b>Pano geçmişi</b> bellekte tutulur, diske yazılmaz. Yalnızca sabitlediğin metinler Island'ın ayarlarında saklanır.</li>
+    <li><b>Mesajlar ve doğrulama kodları</b> macOS'in bildirim kayıtlarından okunur (Tam Disk Erişimi ile) ve yalnızca adada gösterilir.</li>
+    <li><b>Ekran süresi</b> son 14 gün için <code>~/Library/Application Support/Island/ekran-suresi.json</code> dosyasında tutulur.</li>
+    <li><b>Namaz vakitleri</b> Mac'inde hesaplanır.</li>
+    <li><b>Sistem bilgileri</b> (işlemci, sıcaklık, pil) yalnızca o sayfa açıkken okunur.</li>
+    <li><b>Ayna</b> kamerayı yalnızca ekranda gösterir; görüntü kaydedilmez, gönderilmez. Ada kapanınca kamera durur.</li>
+    <li><b>Sesli not ve dikte</b> Apple'ın konuşma tanımasını kullanır: Mac destekliyorsa cihazda yapılır, desteklemiyorsa macOS sesi Apple'a gönderebilir (Apple'ın kendi koşullarıyla).</li>
+    <li><b>Seçili yazıyı çevirme</b> Apple'ın cihaz üstü çeviri özelliğiyle yapılır; dil paketlerini macOS Apple'dan indirir.</li>
+    <li><b>Claude Code bağlantısı</b> yalnızca Mac'indeki yerel bir bağlantı (soket) üzerinden çalışır. Claude ayarların yalnızca Ayarlar'da "Bağla"ya bastığında değişir.</li>
+    <li><b>Çökme raporları</b> kendiliğinden gönderilmez. "Rapor gönder"e basarsan rapor Mail'de ek olarak açılır; göndermek senin elinde.</li>
+  </ul>
+
+  <h2>İnternete çıktığı işler</h2>
+  <table>
+    <tr><th>İş</th><th>Servis</th><th>Ne gönderilir</th></tr>
+    <tr><td>Hava durumu, yağmur uyarısı</td><td>Open-Meteo<br><code>api.open-meteo.com</code></td><td>Konumun, iki ondalığa yuvarlanmış (yaklaşık 1 km) enlem ve boylamı. Konumun şehir adına çevrilmesini macOS, Apple'ın konum hizmetiyle yapar.</td></tr>
+    <tr><td>Canlı skor</td><td>ESPN<br><code>site.api.espn.com</code></td><td>Yalnızca lig adı. Seninle ilgili bir şey gönderilmez.</td></tr>
+    <tr><td>Bilgi kutusunda kurlar</td><td>Frankfurter<br><code>api.frankfurter.dev</code></td><td>Para birimi kodları.</td></tr>
+    <tr><td>Komut çubuğunda kur çevirme</td><td>ExchangeRate-API<br><code>open.er-api.com</code></td><td>Para birimi kodu.</td></tr>
+    <tr><td>Kripto kutusu</td><td>CoinGecko<br><code>api.coingecko.com</code></td><td>Seçtiğin coin adları.</td></tr>
+    <tr><td>Borsa kutusu, gram altın</td><td>Yahoo Finance<br><code>query1.finance.yahoo.com</code></td><td>Seçtiğin hisse kodları. Çerez saklanmaz.</td></tr>
+    <tr><td>Wi-Fi'de internet var mı</td><td>Apple<br><code>www.apple.com</code>, <code>captive.apple.com</code></td><td>Wi-Fi anı açıksa, internetin gidip geldiğini fark etmek için 45 saniyede bir küçük bir sayfa isteği (macOS'in de kullandığı denetim sayfası). İçinde senden bir bilgi yoktur.</td></tr>
+    <tr><td>Hız testi</td><td>Apple<br><code>mensura.cdn-apple.com</code></td><td>Yalnızca hız testini sen başlattığında; ölçüm verisi.</td></tr>
+    <tr><td>Güncelleme denetimi</td><td>GitHub<br><code>github.com</code></td><td>Günde bir kez sürüm dosyasının istenmesi. Güncellemeyi kabul edersen yeni sürüm oradan iner.</td></tr>
+    <tr><td>YouTube kapakları</td><td>YouTube<br><code>i.ytimg.com</code></td><td>Tarayıcıda YouTube videosu çalarken, kapak resmi için videonun kimliği.</td></tr>
+    <tr><td>YouTube indirme araçları</td><td>GitHub (yt-dlp), <code>ffmpeg.martin-riedl.de</code></td><td>Yalnızca bu araçları kurmayı seçersen, bir kez. İndirdiğin videoyu yt-dlp doğrudan YouTube'dan alır.</td></tr>
+    <tr><td>Lisans etkinleştirme (Premium)</td><td>Island'ın lisans sunucusu<br><code>izjyynlnudetyicswrtr.supabase.co</code></td><td>Lisans kodu; Mac'in donanım kimliğinden tek yönlü üretilmiş bir özet (kimliğin kendisi değil); Mac'in adı (Sistem Ayarları › Genel › Paylaşma'daki ad); Island'ın sürümü. Yalnızca lisans kodu girdiysen: kodu girdiğinde ve sonra birkaç günde bir.</td></tr>
+    <tr><td>Web'de arama</td><td>Google</td><td>Yalnızca komut çubuğunda arama yaptığında; arama tarayıcında açılır.</td></tr>
+  </table>
+  <p>Her istekte, internetteki her bağlantıda olduğu gibi, servis IP adresini görür. Bu servislerin kendi gizlilik koşulları vardır.</p>
+
+  <h2>Lisans sunucusunda tutulanlar</h2>
+  <ul>
+    <li>Her etkinleştirme için: kod, Mac özeti, Mac'in adı, Island sürümü, ilk ve son görülme zamanı. Amacı, bir kodun yalnızca bir Mac'te kullanılmasıdır.</li>
+    <li>Kod verilirken satıcı, kodun kime verildiğini (ad) kaydeder.</li>
+    <li>Ayarlar › Premium › Lisansı kaldır'a basınca bu Mac'in etkinleştirme kaydı silinir.</li>
+    <li>Bu kayıtlar dışarıya kapalıdır; yalnızca satıcı görür. Satılmaz, paylaşılmaz.</li>
+  </ul>
+
+  <h2>İzinler</h2>
+  <p>Hepsi isteğe bağlıdır ve her biri yalnızca yanında yazan iş için kullanılır. Vermediğin izin yalnızca o özelliği kapatır.</p>
+  <ul>
+    <li><b>Erişilebilirlik:</b> medya tuşları, gelen arama kartı, iPhone'dan devam et, kısayollar.</li>
+    <li><b>Tam Disk Erişimi:</b> mesajlar, doğrulama kodları, Odak modu, Çöp Sepeti'ne atılanların silme animasyonu.</li>
+    <li><b>Konum:</b> hava, yağmur uyarısı, namaz vakitleri.</li>
+    <li><b>Takvim:</b> toplantı hatırlatması.</li>
+    <li><b>Mikrofon:</b> sesli not ve dikte.</li>
+    <li><b>Kamera:</b> ayna.</li>
+  </ul>
+
+  <h2>iPhone kestirmesi</h2>
+  <p>Island kestirmesini kurarsan, iPhone'dan paylaştığın bağlantı Mac'e Apple'ın Evrensel Pano'su veya iCloud Drive'ın üzerinden gelir. Island bu bağlantıyı başka bir yere göndermez.</p>
+
+  <h2>Değişiklikler</h2>
+  <p>Bu sayfa değişirse üstteki tarih de değişir.</p>
+  <!-- İletişim adresi buraya: <h2>İletişim</h2><p>...</p> -->
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Island · macOS için Dinamik Ada</span>
+    <span><a href="index.html">Ana sayfa</a> · <a href="en/privacy.html">English</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Island — Mac'in çentiği için Dinamik Ada</title>
+<meta name="description" content="Island, MacBook'un çentiğini canlı bir adaya çevirir: müzik, aramalar, şarj, AirPods, zamanlayıcı, dosya rafı, pano geçmişi ve daha fazlası.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="en/">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#"><i></i>Island</a>
+    <ul>
+      <li class="wide"><a href="#ozellikler">Özellikler</a></li>
+      <li class="wide"><a href="#premium">Premium</a></li>
+      <li><a href="#sss">SSS</a></li>
+      <li><a href="gizlilik.html">Gizlilik</a></li>
+      <li><a href="en/">English</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <p class="eyebrow">macOS için Dinamik Ada</p>
+  <h1>Çentik artık <span class="grad">boş durmuyor.</span></h1>
+  <p class="lead">Island, MacBook'un çentiğini canlı bir adaya çevirir. Çalan şarkı, gelen arama, şarj, AirPods, zamanlayıcı ve dosyalar orada görünür; işi bitince ada yine çentiğe çekilir.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/kerimismailturhan/island-surumler/releases/latest/download/Island.dmg">İndir · ücretsiz</a>
+    <a class="btn ghost" href="#ozellikler">Neler yapıyor?</a>
+  </div>
+  <p class="meta">macOS 15 veya sonrası · Apple çipli Mac (M1 ve sonrası) · Türkçe ve İngilizce</p>
+</header>
+
+<!-- 30 saniyelik tanıtım: CSS ile çizilir, video dosyası gerekmez. Gerçek ekran kaydı gelince
+     bu bölümün yerine <video src="img/tanitim.mp4" autoplay muted loop playsinline> konabilir. -->
+<div class="demo wrap" aria-label="Island tanıtımı: altı kısa sahne">
+  <div class="screen">
+    <div class="menubar"><span><span>Finder</span><span>Dosya</span><span>Düzen</span><span>Görünüm</span></span><span><span>%82</span><span>Pzt 09:41</span></span></div>
+    <div class="island">
+      <div class="scene s1">
+        <div class="art"></div>
+        <div class="grow"><b>Gece Yolculuğu</b><small>Lo-fi Kafe</small><div class="bar"><i></i></div></div>
+        <div class="ctl">
+          <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM9.5 12l8.5 6V6z"/></svg>
+          <span class="big"><svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span>
+          <svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+        </div>
+      </div>
+      <div class="scene s2">
+        <div class="face">A</div>
+        <div class="grow"><b>Ayşe</b><small>iPhone · gelen arama</small></div>
+        <span class="round red"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span>
+        <span class="round green"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg></span>
+      </div>
+      <div class="scene wings s3">
+        <svg class="bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <span class="pct">%82</span>
+      </div>
+      <div class="scene s4">
+        <div class="pods"></div>
+        <div class="grow"><b>AirPods Pro</b><div class="batt"><span>Sol %100</span><span>Sağ %100</span><span>Kutu %85</span></div></div>
+      </div>
+      <div class="scene wings s5">
+        <span class="ring"></span>
+        <b style="font-variant-numeric: tabular-nums">24:59</b>
+      </div>
+      <div class="scene s6">
+        <div class="shot"></div>
+        <div class="grow"><b>Ekran görüntüsü</b><small>Rafa eklendi</small></div>
+        <span class="pill">Kopyala</span>
+      </div>
+    </div>
+    <div class="captions">
+      <p class="c1">Müzik<span>Kapak, ilerleme ve kontroller çentiğin altında</span></p>
+      <p class="c2">Aramalar<span>iPhone'a gelen arama Mac'te; aç ya da kapat</span></p>
+      <p class="c3">Şarj<span>Takınca yüzde ve dolma süresi</span></p>
+      <p class="c4">AirPods<span>Kutuyu açınca kulaklık ve kutunun pili</span></p>
+      <p class="c5">Zamanlayıcı<span>Pomodoro ve geri sayım hep gözünün önünde</span></p>
+      <p class="c6">Ekran görüntüsü<span>Kopyala, düzenle, sürükle ya da sil</span></p>
+    </div>
+  </div>
+  <p class="demo-label">30 saniyelik tanıtım · altı sahne</p>
+</div>
+
+<section id="ozellikler">
+  <div class="wrap">
+    <h2>Kendiliğinden gelenler</h2>
+    <p class="sub">Bir şey olduğunda ada kısa bir kartla haber verir. Hangilerinin geleceğini Ayarlar'da sen seçersin.</p>
+    <div class="grid">
+      <div class="card"><div class="chip"></div><h3>Müzik ve video</h3><p>Müzik, Spotify ve tarayıcıdaki videolar: kapak, ilerleme, ses dalgası. Müzik'te sıradaki şarkılar da görünür.</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(48, 209, 88, .55)"></div><h3>Aramalar</h3><p>iPhone'a gelen arama adada: kim aradığı, süre, mikrofon ve bitir düğmesi.</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(48, 209, 88, .55)"></div><h3>Şarj</h3><p>Takınca yüzde ve "%80'e 35 dk" gibi süre. Premium'da kısa 3B şarj filmleri.</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(255, 255, 255, .45)"></div><h3>AirPods</h3><p>Kutunun kapağını açınca kulaklıkların ve kutunun pili; takınca ve çıkarınca kısa bilgi.</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(100, 210, 255, .55)"></div><h3>Mesajlar ve kodlar</h3><p>Gelen mesaj kısa bir kartla. Doğrulama kodunu tek tıkla kopyala (Premium).</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(100, 210, 255, .55)"></div><h3>Hava ve yağmur</h3><p>Yağmur yaklaşınca uyarı ve ayrıntılı hava sayfası. Sabahları günün havası (Premium).</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(255, 159, 10, .55)"></div><h3>Toplantılar</h3><p>Takvimdeki toplantıdan önce hatırlatma.</p></div>
+      <div class="card"><div class="chip" style="--glow: rgba(255, 69, 58, .5)"></div><h3>Canlı skor</h3><p>Takımın maçı sürerken skor ve gol bildirimi, maç bitene kadar kendi sekmesinde.</p></div>
+      <div class="card"><div class="chip"></div><h3>iPhone'dan devam et <em class="pro-tag">Premium</em></h3><p>iPhone'da açtığın sayfa ya da kopyaladığın şey Mac'te tek tıkla.</p></div>
+      <div class="card"><div class="chip"></div><h3>Mac'in anları</h3><p>Odak, Düşük Güç, Wi-Fi, VPN, ekran kaydı, klavye ışığı, ses ve parlaklık.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Açınca bir araç kutusu</h2>
+    <p class="sub">Fareyi çentiğe götür, ada açılsın. Her şey birkaç tık uzakta.</p>
+    <div class="grid">
+      <div class="card"><div class="chip"></div><h3>Dosya rafı</h3><p>Dosyaları adaya bırak, sonra istediğin yere sürükle. AirDrop ile gönder, sıkıştır, resimden PDF yap, videoyu küçült.</p></div>
+      <div class="card"><div class="chip"></div><h3>Pano geçmişi</h3><p>Son 60 kopya, aranabilir. Sabitlediklerini ⌃⌥1…9 ile yazdığın yere yapıştır. Diske yazılmaz.</p></div>
+      <div class="card"><div class="chip"></div><h3>Temizlik</h3><p>Silinmiş uygulamaların kalıntıları, önbellekler, geliştirici dosyaları. Her şey Çöp Sepeti'ne gider, geri alınabilir.</p></div>
+      <div class="card"><div class="chip"></div><h3>Zamanlayıcı ve not</h3><p>Pomodoro, geri sayım, hızlı not ve ayna.</p></div>
+      <div class="card"><div class="chip"></div><h3>Komut çubuğu</h3><p>⌃⌥Boşluk: hatırlatma kur, hesap yap, kur çevir, ara, ayarları aç.</p></div>
+      <div class="card"><div class="chip"></div><h3>Sistem</h3><p>İşlemci, ekran kartı, sıcaklık ve pil sağlığı; hepsi Mac'inde hesaplanır. Ekran süresi Premium'da.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Gerçek ekranlardan</h2>
+    <p class="sub">Uygulamanın kendi çizdiği görüntüler.</p>
+    <div class="shots">
+      <figure><img src="img/bilgi-kutulari.png" alt="Dünya saatleri, kurlar, kripto ve borsa kutuları" loading="lazy"><figcaption>Kendi sekmene bilgi kutuları (Premium): dünya saatleri, kurlar ve gram altın, kripto, borsa.</figcaption></figure>
+      <figure><img src="img/siradaki.png" alt="Müzik sekmesinde sıradaki şarkılar" loading="lazy"><figcaption>Müzik sekmesinde sıradaki şarkılar; tıklayınca o şarkı çalar.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Senin adan</h2>
+    <p class="sub">Premium'la kontrol düğmelerini ve sırasını seç, kendi sekmelerini kur, 25 temadan birini giy. Hareketi azalt ve büyük yazı herkese açık.</p>
+    <div class="grid">
+      <div class="card"><div class="chip"></div><h3>Özelleştir <em class="pro-tag">Premium</em></h3><p>60'a yakın düğmeden 14'ünü seç; altı kendi sekme; açık adanın boyutu ve rengi.</p></div>
+      <div class="card"><div class="chip"></div><h3>Temalar ve görünüm <em class="pro-tag">Premium</em></h3><p>25 ada teması, sekme çubuğunun yeri, kart ve gösterge stilleri.</p></div>
+      <div class="card"><div class="chip"></div><h3>Erişilebilirlik</h3><p>macOS'in "Hareketi azalt" ayarına uyar; yazı boyutu Normal, Büyük, Daha büyük.</p></div>
+      <div class="card"><div class="chip"></div><h3>Pil dostu</h3><p>Pildeyken hafif mod: animasyonlar yavaşlar, 3B sahneler daha az kare çizer. Boşta işlemci ~%2.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="premium">
+  <div class="wrap">
+    <h2 class="center">Ücretsiz başla</h2>
+    <p class="sub" style="text-align: center; margin-left: auto; margin-right: auto">Island'ın çoğu ücretsizdir. Premium'u 3 gün ücretsiz dene; beğenirsen lisans koduyla açık kalır.</p>
+    <div class="plans">
+      <div class="plan">
+        <p class="tag">Ücretsiz</p>
+        <h3>Island</h3>
+        <ul>
+          <li>Müzik ve video, aramalar, şarj, AirPods, mesajlar</li>
+          <li>Dosya rafı, pano geçmişi, zamanlayıcı, not, ayna</li>
+          <li>Yağmur uyarısı, hava sayfası, canlı skor, toplantılar</li>
+          <li>Temizlik taraması, sistem sayfası, komut çubuğu</li>
+          <li>Hareketi azalt, yazı boyutu, Türkçe ve İngilizce</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <p class="tag">Premium · 3 gün ücretsiz dene</p>
+        <h3>Island Premium</h3>
+        <ul>
+          <li>3B şarj filmleri ve silme animasyonları</li>
+          <li>25 tema, görünüm stilleri, Özelleştir ve bilgi kutuları</li>
+          <li>iPhone kartları: devam et, kopyalananlar, doğrulama kodu</li>
+          <li>Evcil hayvan, ekran süresi, namaz vakitleri, sabah havası</li>
+          <li>Sesli not, seçili yazıyı çevirme, kilit ekranı bilgileri</li>
+          <li>Temizlikte tek tıkla silme, uygulama kalıntısı önerisi</li>
+        </ul>
+        <!-- Satın alma bağlantısı buraya: <a class="btn primary" href="...">Premium al</a> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sss" class="faq">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <details><summary>Mac "açılamıyor" ya da "geliştirici doğrulanamıyor" diyor.</summary>
+      <p>Island henüz Apple'ın noter onayından geçmedi. İlk açılışta: Sistem Ayarları › Gizlilik ve Güvenlik'e git, aşağıda Island için çıkan "Yine de Aç" düğmesine bas. Bu yalnızca bir kez gerekir.</p></details>
+    <details><summary>Çentiği olmayan Mac'te ya da harici ekranda çalışır mı?</summary>
+      <p>Evet. Çentik yoksa ada ekranın üst ortasında küçük bir hap olarak durur ve aynı şekilde açılır.</p></details>
+    <details><summary>Neden izin istiyor?</summary>
+      <p>Her izin bir iş içindir ve hepsi isteğe bağlıdır. Erişilebilirlik: medya tuşları, gelen arama, iPhone'dan devam et. Tam Disk Erişimi: mesajlar, doğrulama kodları, Odak modu. Konum: hava, yağmur uyarısı, namaz vakitleri. Takvim: toplantı hatırlatması. Mikrofon: sesli not. Vermediğin izin yalnızca o özelliği kapatır.</p></details>
+    <details><summary>Pili ya da işlemciyi yorar mı?</summary>
+      <p>Boşta işlemcinin yaklaşık %2'sini kullanır. Pildeyken hafif moda geçer: 3B sahneler daha az kare çizer, animasyonlar yavaşlar. Sistem bilgileri yalnızca o sayfa açıkken okunur.</p></details>
+    <details><summary>Verilerim bir yere gönderiliyor mu?</summary>
+      <p>Hayır, reklam ya da izleme yok. Pano geçmişi, mesajlar ve ekran süresi Mac'inde kalır. Hava durumu ve kurlar gibi bilgiler ilgili servisten okunur. Ayrıntılar <a href="gizlilik.html">gizlilik politikasında</a>.</p></details>
+    <details><summary>Premium nasıl çalışır?</summary>
+      <p>İlk açılışta 3 gün Premium denersin. Sonra Premium özellikler kapanır, ücretsiz olanlar çalışmaya devam eder. Lisans kodu bir Mac'te çalışır; Mac değiştirirsen Ayarlar › Premium › Lisansı kaldır ile kodu boşaltıp yeni Mac'e girebilirsin.</p></details>
+    <details><summary>Nasıl güncellenir?</summary>
+      <p>Island günde bir kez yeni sürüme bakar ve varsa adada "Güncelle" kartı çıkarır. İndirilen sürümün imzası denetlenir; imza tutmazsa kurulmaz.</p></details>
+    <details><summary>Temizlik bir şeyimi silebilir mi?</summary>
+      <p>Temizlik her şeyi Çöp Sepeti'ne taşır, kalıcı silmez; "Geri al" ile eski yerine döner. Silinmiş uygulama kalıntıları asla önceden seçili gelmez.</p></details>
+    <details><summary>Nasıl kaldırırım?</summary>
+      <p>Island'ı kapat ve Uygulamalar klasöründen Çöp Sepeti'ne at. İstersen ayarlarını da <code>~/Library/Preferences/com.local.island.plist</code> dosyasıyla silebilirsin.</p></details>
+    <details><summary>Bir hata buldum.</summary>
+      <p>Island çökerse bir sonraki açılışta adada "Rapor gönder" kartı çıkar. Raporu Mail'de ek olarak açar; göndermek senin elinde, kendiliğinden hiçbir şey gönderilmez.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="privacy-box">
+      <h2>Mac'inde kalır</h2>
+      <p class="sub" style="margin-bottom: 0">Hesap yok, reklam yok, izleme yok. Pano geçmişi diske bile yazılmaz. İnternete yalnızca hava, kur, skor ve güncelleme gibi işler için, o işin servisine çıkar. <a href="gizlilik.html">Gizlilik politikası →</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Island · macOS için Dinamik Ada</span>
+    <span><a href="gizlilik.html">Gizlilik</a> · <a href="https://github.com/kerimismailturhan/island-surumler/releases">Sürümler</a> · <a href="en/">English</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

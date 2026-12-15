@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Island</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="tr" href="../gizlilik.html">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="./"><i></i>Island</a>
+    <ul>
+      <li><a href="./#features">Features</a></li>
+      <li><a href="./#faq">FAQ</a></li>
+      <li><a href="../gizlilik.html">Türkçe</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="doc">
+  <h1>Privacy policy</h1>
+  <p class="updated">Last updated: December 13, 2026</p>
+
+  <h2>In short</h2>
+  <ul>
+    <li>Island has no accounts. No ads, no analytics, no tracking.</li>
+    <li>What it reads on your Mac (clipboard, messages, notifications, screen time, files) stays on your Mac and is never sent to a server.</li>
+    <li>It goes online only for the jobs listed below, and for each job only to that job's service.</li>
+  </ul>
+
+  <h2>What stays on your Mac</h2>
+  <ul>
+    <li><b>Clipboard history</b> is kept in memory and never written to disk. Only the texts you pin are saved in Island's settings.</li>
+    <li><b>Messages and verification codes</b> are read from macOS's notification records (with Full Disk Access) and shown only on the island.</li>
+    <li><b>Screen time</b> for the last 14 days is kept in <code>~/Library/Application Support/Island/ekran-suresi.json</code>.</li>
+    <li><b>Prayer times</b> are calculated on your Mac.</li>
+    <li><b>System details</b> (CPU, temperature, battery) are read only while that page is open.</li>
+    <li><b>The mirror</b> only shows the camera on screen; nothing is recorded or sent. The camera stops when the island closes.</li>
+    <li><b>Voice notes and dictation</b> use Apple's speech recognition: on the device when your Mac supports it; otherwise macOS may send the audio to Apple (under Apple's own terms).</li>
+    <li><b>Translating selected text</b> uses Apple's on-device translation; macOS downloads the language packs from Apple.</li>
+    <li><b>The Claude Code link</b> works only through a local connection (socket) on your Mac. Your Claude settings change only when you press "Connect" in Settings.</li>
+    <li><b>Crash reports</b> are never sent automatically. If you press "Send report", the report opens in Mail as an attachment; sending it is up to you.</li>
+  </ul>
+
+  <h2>When it goes online</h2>
+  <table>
+    <tr><th>Job</th><th>Service</th><th>What is sent</th></tr>
+    <tr><td>Weather, rain alerts</td><td>Open-Meteo<br><code>api.open-meteo.com</code></td><td>Your latitude and longitude, rounded to two decimals (about 1 km). macOS turns your location into a city name using Apple's location service.</td></tr>
+    <tr><td>Live scores</td><td>ESPN<br><code>site.api.espn.com</code></td><td>Only the league name. Nothing about you.</td></tr>
+    <tr><td>Rates in info boxes</td><td>Frankfurter<br><code>api.frankfurter.dev</code></td><td>Currency codes.</td></tr>
+    <tr><td>Currency conversion in the command bar</td><td>ExchangeRate-API<br><code>open.er-api.com</code></td><td>A currency code.</td></tr>
+    <tr><td>Crypto box</td><td>CoinGecko<br><code>api.coingecko.com</code></td><td>The coin names you chose.</td></tr>
+    <tr><td>Stocks box, gold</td><td>Yahoo Finance<br><code>query1.finance.yahoo.com</code></td><td>The ticker symbols you chose. No cookies are kept.</td></tr>
+    <tr><td>Is there internet on Wi-Fi</td><td>Apple<br><code>www.apple.com</code>, <code>captive.apple.com</code></td><td>With the Wi-Fi moment on, a small page request every 45 seconds to notice when the internet drops or returns (the same check page macOS uses). It carries nothing about you.</td></tr>
+    <tr><td>Speed test</td><td>Apple<br><code>mensura.cdn-apple.com</code></td><td>Only when you start a speed test; measurement data.</td></tr>
+    <tr><td>Update check</td><td>GitHub<br><code>github.com</code></td><td>Once a day, a request for the version file. If you accept an update, the new version downloads from there.</td></tr>
+    <tr><td>YouTube artwork</td><td>YouTube<br><code>i.ytimg.com</code></td><td>While a YouTube video plays in your browser, the video's ID to fetch its thumbnail.</td></tr>
+    <tr><td>YouTube download tools</td><td>GitHub (yt-dlp), <code>ffmpeg.martin-riedl.de</code></td><td>Only if you choose to install these tools, once. Videos you download are fetched by yt-dlp directly from YouTube.</td></tr>
+    <tr><td>License activation (Premium)</td><td>Island's license server<br><code>izjyynlnudetyicswrtr.supabase.co</code></td><td>The license code; a one-way digest made from your Mac's hardware ID (not the ID itself); your Mac's name (the one in System Settings › General › Sharing); Island's version. Only if you entered a license code: when you enter it and then every few days.</td></tr>
+    <tr><td>Web search</td><td>Google</td><td>Only when you search from the command bar; the search opens in your browser.</td></tr>
+  </table>
+  <p>As with any connection on the internet, each service sees your IP address. These services have their own privacy terms.</p>
+
+  <h2>What the license server keeps</h2>
+  <ul>
+    <li>For each activation: the code, the Mac digest, the Mac's name, Island's version, and when it was first and last seen. Its purpose is to keep a code to one Mac.</li>
+    <li>When a code is issued, the seller records who it was issued to (a name).</li>
+    <li>Settings › Premium › Remove license deletes this Mac's activation record.</li>
+    <li>These records are closed to the outside; only the seller sees them. They are never sold or shared.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>All are optional, and each is used only for the job written next to it. A permission you don't grant only turns off that feature.</p>
+  <ul>
+    <li><b>Accessibility:</b> media keys, the incoming call card, continue from iPhone, shortcuts.</li>
+    <li><b>Full Disk Access:</b> messages, verification codes, Focus mode, the delete animation for things moved to the Trash.</li>
+    <li><b>Location:</b> weather, rain alerts, prayer times.</li>
+    <li><b>Calendar:</b> meeting reminders.</li>
+    <li><b>Microphone:</b> voice notes and dictation.</li>
+    <li><b>Camera:</b> the mirror.</li>
+  </ul>
+
+  <h2>iPhone shortcut</h2>
+  <p>If you install the Island shortcut, links you share from your iPhone reach the Mac through Apple's Universal Clipboard or iCloud Drive. Island doesn't send them anywhere else.</p>
+
+  <h2>Changes</h2>
+  <p>If this page changes, so does the date at the top.</p>
+  <!-- Contact address goes here: <h2>Contact</h2><p>...</p> -->
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Island · a Dynamic Island for macOS</span>
+    <span><a href="./">Home</a> · <a href="../gizlilik.html">Türkçe</a></span>
+  </div>
+</footer>
+</body>
+</html>
